@@ -12,6 +12,7 @@ unzip into c:\compiling\eclair-master
 run powershell and navigate into source code folder (i.e. eclair-master):
 
 cd..
+
 cd..
 
 cd compiling\eclair-master
