@@ -1,5 +1,7 @@
 Step by step description for how to compile eclair (including GUI) from source:
 
+Go to https://github.com/ACINQ/eclair/blob/master/BUILD.md
+
 download Maven and unpack into C:\compiling\maven
 
 follow the instructions in the C:\compiling\maven\README.txt
