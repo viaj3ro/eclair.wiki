@@ -10,7 +10,7 @@ download most up to date eclair source code package: https://github.com/ACINQ/ec
 
 or the latest official release (doesn't contain the most recent updates since the release): https://github.com/ACINQ/eclair/releases
 
-unzip into c:\compiling\eclair-master
+unzip into C:\compiling\eclair-master
 
 run powershell and navigate into source code folder (i.e. eclair-master):
 
@@ -27,7 +27,7 @@ C:\compiling\eclair-master>
 
 from inside the source code folder run this command:
 
-c:\compiling\maven\bin\mvn.cmd package -DskipTests -e
+C:\compiling\maven\bin\mvn.cmd package -DskipTests -e
 
 if everything runs through, you can find the binaries as a zip file in
 
