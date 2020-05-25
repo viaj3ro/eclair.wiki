@@ -6,8 +6,9 @@ download Maven and unpack into C:\compiling\maven
 
 follow the instructions in the C:\compiling\maven\README.txt
 
+download latest eclair source code package from https://github.com/ACINQ/eclair/archive/master.zip
 
-download eclair source code package from https://github.com/ACINQ/eclair/archive/master.zip
+or the latest official release from https://github.com/ACINQ/eclair/releases
 
 unzip into c:\compiling\eclair-master
 
