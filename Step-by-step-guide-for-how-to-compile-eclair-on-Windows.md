@@ -1,4 +1,4 @@
-Step by step description for how to compile eclair (including GUI) from source:
+Step by step guide for how to compile eclair (including GUI) from source:
 
 Go to https://github.com/ACINQ/eclair/blob/master/BUILD.md
 
