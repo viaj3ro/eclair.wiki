@@ -32,3 +32,4 @@ C:\compiling\maven\bin\mvn.cmd package -DskipTests -e
 if everything runs through, you can find the binaries as a zip file in
 
 C:\compiling\eclair-master\eclair-node-gui\target
+C:\compiling\eclair-master\eclair-node\target
