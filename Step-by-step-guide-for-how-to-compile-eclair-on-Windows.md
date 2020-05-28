@@ -12,7 +12,7 @@ or the latest official release (doesn't contain the most recent updates): https:
 
 unzip into `C:\compiling\eclair-master`
 
-run Windows PowerShell and navigate into source code folder (i.e. eclair-master):
+run Windows PowerShell as Administrator and navigate into source code folder (i.e. eclair-master):
 
 `cd..`
 
